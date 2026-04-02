@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Procrastiwhat",
   "version": "1.0.0",
-  "description": "Procrastiwhat is a Chrome extension that blocks distracting websites and replaces them with a focused to-do screen, helping you turn procrastination into action.",
+  "description": "Procrastiwhat blocks distracting websites and replaces them with a focused to-do screen.",
   "icons": {
       "16": "icon.png",
       "48": "icon.png",
@@ -10,8 +10,7 @@
   },
   "permissions": [
     "storage",
-    "declarativeNetRequest",
-    "tabs"
+    "declarativeNetRequest"
   ],
   "host_permissions": [
     "<all_urls>"
