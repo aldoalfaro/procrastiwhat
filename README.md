@@ -2,6 +2,8 @@
 
 Procrastiwhat is a Chrome extension that blocks distracting websites and replaces them with a focused to-do screen, helping you turn procrastination into action.
 
+Learn more: [Procrastiwhat](https://aldoalfaro.com/procrastiwhat/)
+
 ## Features
 
 - Blocks selected websites and redirects them to the Procrastiwhat home screen
